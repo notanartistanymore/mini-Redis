@@ -1,0 +1,13 @@
+[project]
+name = "mini-redis"
+version = "0.1.0"
+description = "In-memory gRPC key-value store with TTL and LRU"
+requires-python = ">=3.13"
+dependencies = ["grpcio>=1.80,<2", "protobuf>=6.33.6,<7"]
+
+[dependency-groups]
+dev = ["grpcio-tools>=1.80,<2", "pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
